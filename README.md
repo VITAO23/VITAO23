@@ -1,6 +1,6 @@
 # Olá, eu sou Victor Hugo 👋
 
-**Full Stack Developer | Node.js | TypeScript | React | Technical Leadership**
+**Full Stack Developer | Node.js | TypeScript | React 
 
 Bacharel em Sistemas de Informação, com experiência no desenvolvimento de aplicações web, APIs REST, integrações de sistemas e liderança técnica de equipes de desenvolvimento.
 
